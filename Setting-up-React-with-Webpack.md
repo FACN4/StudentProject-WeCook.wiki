@@ -52,6 +52,26 @@ module.exports = {
 
 ```
 
+### Using HTML webpack plugin 
+
+Create a index.html file in the dist folder. A template makes it easier to make changes later
+
+``` html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie="edge">
+<title>My React App</title>
+</head>
+<body>
+<div id="app"></div>
+</body>
+</html>
+
+```
+
 ### Create .babel.rc 
 ```javascript
 {
