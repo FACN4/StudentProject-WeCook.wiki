@@ -40,7 +40,7 @@ This ensures the client knows where to go when we use fetch, so we don't have to
 ``` javascript
 componentDidMount() {
 	fetch(‘/api/customers’)
-	.then(res => res.json()
+	.then(res => res.json())
 	.then(customers => this.setState({customers}, () => console.log(‘Customers fetched..), customers)));
 }
 ```
