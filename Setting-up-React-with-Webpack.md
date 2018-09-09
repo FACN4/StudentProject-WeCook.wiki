@@ -116,7 +116,7 @@ Add the following to the packages.json
 
 ```javascript 
 "scripts" : {
-"build": "webpack --mode production""
+"build": "webpack --mode production"
 }
 ```
 
