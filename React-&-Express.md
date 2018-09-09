@@ -1,5 +1,3 @@
-# React & Express Together
-
 ## General Information
 
 * We need to have 2 different ports running - one with the client/frontend server (React) and one for the backend server (Express). To do this we need to use the 'concurrently' package.
@@ -71,3 +69,18 @@ Then we add a dev script:
 ```
 
 So now all we need to do is npm run dev when we want to run both servers.
+
+## Deploying to Heroku
+
+We need to keep our normal run script for the server. 
+
+**Note: The code below is not 100% tested so may require changes later.**
+
+```javascript 
+"scripts" : {
+"server" : "nodemon server.js",
+"client": "npm start --prefix client",
+"dev": "concurrently \"npm run server\" \"npm run client\""
+"start": "concurrently \"npm run client\" \"node index.js\"" 
+}
+```
