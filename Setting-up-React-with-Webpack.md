@@ -53,10 +53,11 @@ module.exports = {
 ```
 
 ### Create .babel.rc 
-
+```javascript
 {
     "presets" : ["env", "react"]
 }
+```
 
 ### Create index.js React file
 
