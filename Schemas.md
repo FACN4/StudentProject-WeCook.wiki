@@ -6,6 +6,6 @@
 ![image](https://user-images.githubusercontent.com/28222381/45286349-3c332100-b4ee-11e8-9457-814f4d8d1070.png)
 
 ### 11/9/2018
-https://user-images.githubusercontent.com/28222381/45351530-19247200-b5bf-11e8-832d-c5a38a43a93a.png
+![image](https://user-images.githubusercontent.com/28222381/45351530-19247200-b5bf-11e8-832d-c5a38a43a93a.png)
 ### 11/9/2018 v2
-https://user-images.githubusercontent.com/28222381/45352237-b633da80-b5c0-11e8-94b6-f95383e66f87.png
+![image](https://user-images.githubusercontent.com/28222381/45352237-b633da80-b5c0-11e8-94b6-f95383e66f87.png)
